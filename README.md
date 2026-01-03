@@ -39,6 +39,7 @@ Awesome Apple Watch is an awesome list for people who need a certain feature on 
     * [Motion](#motion)
     * [Utility](#utility)
     * [Plugin](#plugin)
+    * [APIs](#apis)
     * [Other Library](#other-library)
 * [Tutorials](#tutorials)
 * [Books](#books)
@@ -114,6 +115,14 @@ Awesome Apple Watch is an awesome list for people who need a certain feature on 
 #### Flutter
 
 * [Flutter Watchtips](https://github.com/magnatronus/flutter-watchtips) - Flutter App (Embedded Watch Kit app with iOS version)
+
+### APIs
+
+APIs for building watchOS applications with external data and services.
+
+| Name | Description |
+|:----:|:-----------:|
+| [Vedika API](https://vedika.io) | Vedic astrology API with daily horoscopes, birth charts, panchang, and AI-powered astrological insights. Ideal for horoscope and wellness watch apps. |
 
 ### Other Library
 

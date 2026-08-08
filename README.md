@@ -86,6 +86,7 @@ Awesome Apple Watch is an awesome list for people who need a certain feature on 
 | Name | License | Demo |
 |:----:|:-------:|:----:|
 | [WatchShaker](https://github.com/ezefranca/WatchShaker) | MIT | ![WatchShaker](https://raw.githubusercontent.com/ezefranca/WatchShaker/master/giphy%20(1).gif) |
+| [SignalFusionKit](https://github.com/izetg/SignalFusionKit) | [MIT](https://github.com/izetg/SignalFusionKit/blob/master/LICENSE) | No Demo Image |
 
 ### Utility
 

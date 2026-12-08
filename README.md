@@ -209,6 +209,7 @@ Awesome Apple Watch is an awesome list for people who need a certain feature on 
 * [WorkoutExporter](https://github.com/WorkoutExporter/WorkoutExporter) - Exporting Workouts tracked by Apple Watch into files ready for sharing
 * [TermiWatch](https://github.com/kuglee/TermiWatch) - Terminal Watch Face for Apple Watch
 * [WatchTube](https://github.com/WatchTubeTeam/WatchTube) - Powerful YouTube client for Apple Watch
+* [Upcycle](https://github.com/louiskl/upcycle-source) - SwiftUI indoor cycling app: HealthKit workout session on the Watch for live heart rate, WatchConnectivity sync with the iPhone, complication (GPL-3.0)
 
 # Other Awesome Lists
 
